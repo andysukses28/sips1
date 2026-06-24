@@ -870,8 +870,8 @@ export default function App() {
 
           {/* Quick Footer inside desktop sidebar */}
           <div className={`hidden md:block pt-4 border-t px-3 text-[10px] font-sans leading-relaxed transition-colors ${isDark ? "border-white/10 text-slate-400" : "border-slate-200 text-slate-500"}`}>
-            <p className={`font-semibold ${isDark ? "text-slate-300" : "text-slate-800"}`}>SMA Nusantara Mandiri v1.0</p>
-            <p className="mt-0.5">Sistem Kasir Offline-First Terintegrasi Google Sheet.</p>
+            <p className={`font-semibold ${isDark ? "text-slate-300" : "text-slate-800"}`}>AndySoftware v1.0</p>
+            <p className="mt-0.5">Sistem Cerdas Pembayaran Sekolah.</p>
           </div>
 
         </aside>
